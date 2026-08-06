@@ -1,0 +1,49 @@
+#seca{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    
+}
+#text{
+    border-radius: 22px;
+    border-color: lightgrey;
+    padding: 16px;
+}
+#age{
+    border-radius: 22px;
+    border-color: lightgrey;
+    padding: 16px;
+}
+#a{
+    font-size: 18px;
+    font-family: monospace;
+    color: blueviolet;
+}
+#but{
+    
+    font-size: 20px;
+    border-radius: 16px;
+    display: flex;
+    text-align: center;
+    
+    
+}piece
+#b{
+    font-size:40px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#feild{
+    height: 190px;
+    border: 3px solid pink;
+    background-color: hotpink;
+    width: 200px;
+    height: 250px;
+}
+#secb{
+    font-size: 22px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
